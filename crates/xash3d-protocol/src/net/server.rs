@@ -10,16 +10,16 @@ use crate::{
 
 use bitflags::bitflags;
 
-#[deprecated(since = "0.2.1", note = "use server_info::Region instead")]
+#[deprecated(since = "0.3.0", note = "use server_info::Region instead")]
 pub use crate::server_info::Region;
 
-#[deprecated(since = "0.2.1", note = "use server_info::ServerType instead")]
+#[deprecated(since = "0.3.0", note = "use server_info::ServerType instead")]
 pub use crate::server_info::ServerType;
 
-#[deprecated(since = "0.2.1", note = "use server_info::ServerFlags instead")]
+#[deprecated(since = "0.3.0", note = "use server_info::ServerFlags instead")]
 pub use crate::server_info::ServerFlags;
 
-#[deprecated(since = "0.2.1", note = "use server_info::Os instead")]
+#[deprecated(since = "0.3.0", note = "use server_info::Os instead")]
 pub use crate::server_info::Os;
 
 /// Sended to a master server before `ServerAdd` packet.

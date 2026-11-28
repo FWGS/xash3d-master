@@ -1,6 +1,22 @@
 
 # cargo-vet imports lock
 
+[[unpublished.xash3d-admin]]
+version = "0.3.0"
+audited_as = "0.2.0"
+
+[[unpublished.xash3d-master]]
+version = "0.3.0"
+audited_as = "0.2.1"
+
+[[unpublished.xash3d-protocol]]
+version = "0.3.0"
+audited_as = "0.2.0"
+
+[[unpublished.xash3d-query]]
+version = "0.3.0"
+audited_as = "0.2.0"
+
 [[publisher.aho-corasick]]
 version = "1.1.5"
 when = "2026-08-03"

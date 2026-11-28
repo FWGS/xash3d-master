@@ -24,7 +24,7 @@ pub mod map;
 pub mod server_info;
 pub mod wrappers;
 
-#[deprecated(since = "0.2.1", note = "use net module instead")]
+#[deprecated(since = "0.3.0", note = "use net module instead")]
 #[cfg(feature = "net")]
 pub use crate::net::{admin, game, master, server};
 

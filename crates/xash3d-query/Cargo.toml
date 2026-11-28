@@ -1,7 +1,7 @@
 [package]
 name = "xash3d-query"
 description = "Tool for querying servers from Xash3D master server"
-version = "0.2.0"
+version = "0.3.0"
 license = "GPL-3.0-only"
 keywords = ["xash3d"]
 categories = ["command-line-utilities"]

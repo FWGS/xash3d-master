@@ -879,7 +879,7 @@ checksum = "8c3b93199df0ab874cdf0c6a94f0a0dc3423fe41f1cafb62b8bd7b1deb277aef"
 
 [[package]]
 name = "xash3d-admin"
-version = "0.2.0"
+version = "0.3.0"
 dependencies = [
  "blake2b_simd",
  "crossterm",
@@ -890,7 +890,7 @@ dependencies = [
 
 [[package]]
 name = "xash3d-master"
-version = "0.2.1"
+version = "0.3.0"
 dependencies = [
  "ahash",
  "bitflags",
@@ -920,7 +920,7 @@ dependencies = [
 
 [[package]]
 name = "xash3d-protocol"
-version = "0.2.0"
+version = "0.3.0"
 dependencies = [
  "bitflags",
  "log",
@@ -929,7 +929,7 @@ dependencies = [
 
 [[package]]
 name = "xash3d-query"
-version = "0.2.0"
+version = "0.3.0"
 dependencies = [
  "crossterm",
  "fastrand",

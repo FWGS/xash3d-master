@@ -383,18 +383,18 @@ mod tests {
         assert!(MapIter::from_slice(b"\\abc\\123\0").is_err());
         assert!(MapIter::from_slice(b"\\abc\0\\123").is_err());
 
-        let s = CStr::from_bytes_with_nul(b"\0").unwrap();
+        let s = c"";
         let mut it = MapIter::from_cstr(s).unwrap();
         assert!(it.next().is_none());
 
-        let s = CStr::from_bytes_with_nul(b"\\key0\\value0\0").unwrap();
+        let s = c"\\key0\\value0";
         let mut it = MapIter::from_cstr(s).unwrap();
         let (k, v) = it.next().unwrap().unwrap();
         assert_eq!(k, "key0");
         assert_eq!(v, "value0");
         assert!(it.next().is_none());
 
-        let s = CStr::from_bytes_with_nul(b"abc\\123\0").unwrap();
+        let s = c"abc\\123";
         assert!(MapIter::from_cstr(s).is_err());
     }
 }

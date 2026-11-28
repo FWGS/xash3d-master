@@ -4,7 +4,7 @@ members = ["crates/*"]
 
 [workspace.package]
 authors = ["Denis Drakhnia <numas13@gmail.com>"]
-rust-version = "1.76"
+rust-version = "1.95"
 homepage = "https://xash.su"
 repository = "https://github.com/FWGS/xash3d-master"
 

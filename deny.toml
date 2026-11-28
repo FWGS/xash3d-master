@@ -28,5 +28,8 @@ allow-git = []
 [bans]
 # Deny multiple versions of the same crate.
 multiple-versions = "deny"
+skip = [
+    { crate = "syn@2", reason = "zerocopy-derive is not on syn 3 yet" },
+]
 # Deny if a crate version requirement is `*`.
 wildcards = "deny"

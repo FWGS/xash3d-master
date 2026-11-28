@@ -33,3 +33,5 @@ skip = [
 ]
 # Deny if a crate version requirement is `*`.
 wildcards = "deny"
+# Except for path dev-dependencies, which are stripped on publish.
+allow-wildcard-paths = true

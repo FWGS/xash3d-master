@@ -161,17 +161,35 @@ criteria = "safe-to-deploy"
 delta = "0.9.4 -> 0.9.5"
 notes = "Minor changes to docs."
 
+[[trusted.aho-corasick]]
+criteria = "safe-to-run"
+user-id = 189 # Andrew Gallant (BurntSushi)
+start = "2019-03-28"
+end = "2027-11-28"
+
 [[trusted.anstyle]]
 criteria = "safe-to-run"
 user-id = 6743 # Ed Page (epage)
 start = "2022-05-18"
 end = "2027-05-13"
 
+[[trusted.autocfg]]
+criteria = "safe-to-run"
+user-id = 539 # Josh Stone (cuviper)
+start = "2019-05-22"
+end = "2027-11-28"
+
 [[trusted.cc]]
 criteria = "safe-to-deploy"
 user-id = 55123 # rust-lang-owner
 start = "2022-10-29"
 end = "2027-05-13"
+
+[[trusted.cfg-if]]
+criteria = "safe-to-deploy"
+user-id = 55123 # rust-lang-owner
+start = "2025-06-09"
+end = "2027-11-28"
 
 [[trusted.clap]]
 criteria = "safe-to-deploy"
@@ -191,6 +209,18 @@ user-id = 6743 # Ed Page (epage)
 start = "2022-04-15"
 end = "2027-05-13"
 
+[[trusted.either]]
+criteria = "safe-to-run"
+user-id = 539 # Josh Stone (cuviper)
+start = "2019-04-02"
+end = "2027-11-28"
+
+[[trusted.equivalent]]
+criteria = "safe-to-deploy"
+user-id = 539 # Josh Stone (cuviper)
+start = "2023-02-05"
+end = "2027-11-28"
+
 [[trusted.find-msvc-tools]]
 criteria = "safe-to-deploy"
 user-id = 539 # Josh Stone (cuviper)
@@ -208,6 +238,12 @@ criteria = "safe-to-deploy"
 user-id = 55123 # rust-lang-owner
 start = "2025-04-30"
 end = "2027-04-27"
+
+[[trusted.indexmap]]
+criteria = "safe-to-deploy"
+user-id = 539 # Josh Stone (cuviper)
+start = "2020-01-15"
+end = "2027-11-28"
 
 [[trusted.itoa]]
 criteria = "safe-to-deploy"
@@ -237,7 +273,7 @@ end = "2027-04-27"
 criteria = "safe-to-deploy"
 user-id = 189 # Andrew Gallant (BurntSushi)
 start = "2019-07-07"
-end = "2026-03-04"
+end = "2027-11-28"
 
 [[trusted.mio]]
 criteria = "safe-to-deploy"
@@ -269,6 +305,18 @@ user-id = 3618 # David Tolnay (dtolnay)
 start = "2019-04-09"
 end = "2027-04-27"
 
+[[trusted.regex]]
+criteria = "safe-to-run"
+user-id = 189 # Andrew Gallant (BurntSushi)
+start = "2019-02-27"
+end = "2027-11-28"
+
+[[trusted.regex-automata]]
+criteria = "safe-to-run"
+user-id = 189 # Andrew Gallant (BurntSushi)
+start = "2019-02-25"
+end = "2027-11-28"
+
 [[trusted.regex-syntax]]
 criteria = "safe-to-run"
 user-id = 189 # Andrew Gallant (BurntSushi)
@@ -279,7 +327,13 @@ end = "2027-05-13"
 criteria = "safe-to-deploy"
 user-id = 6825 # Dan Gohman (sunfishcode)
 start = "2021-10-29"
-end = "2026-03-04"
+end = "2027-11-28"
+
+[[trusted.rustversion]]
+criteria = "safe-to-deploy"
+user-id = 3618 # David Tolnay (dtolnay)
+start = "2019-07-08"
+end = "2027-11-28"
 
 [[trusted.scopeguard]]
 criteria = "safe-to-deploy"
@@ -291,13 +345,19 @@ end = "2025-04-07"
 criteria = "safe-to-deploy"
 user-id = 3618 # David Tolnay (dtolnay)
 start = "2019-03-01"
-end = "2025-04-04"
+end = "2027-11-28"
+
+[[trusted.serde_core]]
+criteria = "safe-to-deploy"
+user-id = 3618 # David Tolnay (dtolnay)
+start = "2025-09-13"
+end = "2027-11-28"
 
 [[trusted.serde_derive]]
 criteria = "safe-to-deploy"
 user-id = 3618 # David Tolnay (dtolnay)
 start = "2019-03-01"
-end = "2025-04-04"
+end = "2027-11-28"
 
 [[trusted.serde_json]]
 criteria = "safe-to-deploy"
@@ -313,7 +373,7 @@ end = "2027-04-27"
 
 [[trusted.smallvec]]
 criteria = "safe-to-deploy"
-user-id = 2017 # Matt Brubeck (mbrubeck)
+user-id = 2017
 start = "2019-10-28"
 end = "2025-04-07"
 
@@ -369,7 +429,7 @@ end = "2027-04-27"
 criteria = "safe-to-deploy"
 user-id = 3618 # David Tolnay (dtolnay)
 start = "2021-10-02"
-end = "2026-03-04"
+end = "2027-11-28"
 
 [[trusted.walkdir]]
 criteria = "safe-to-run"
@@ -475,13 +535,13 @@ end = "2025-04-04"
 
 [[trusted.zerocopy]]
 criteria = "safe-to-deploy"
-user-id = 7178 # Joshua Liebow-Feeser (joshlf)
+user-id = 7178
 start = "2019-02-28"
 end = "2027-04-27"
 
 [[trusted.zerocopy-derive]]
 criteria = "safe-to-deploy"
-user-id = 7178 # Joshua Liebow-Feeser (joshlf)
+user-id = 7178
 start = "2019-02-28"
 end = "2027-04-27"
 

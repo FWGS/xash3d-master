@@ -34,6 +34,30 @@ audit-as-crates-io = true
 [policy.xash3d-query]
 audit-as-crates-io = true
 
+[[exemptions.ahash]]
+version = "0.8.15"
+criteria = "safe-to-deploy"
+
+[[exemptions.arrayvec]]
+version = "0.7.9"
+criteria = "safe-to-deploy"
+
+[[exemptions.bitflags]]
+version = "2.13.2"
+criteria = "safe-to-deploy"
+
+[[exemptions.blake2b_simd]]
+version = "1.0.5"
+criteria = "safe-to-deploy"
+
+[[exemptions.cc]]
+version = "1.12.0"
+criteria = "safe-to-run"
+
+[[exemptions.constant_time_eq]]
+version = "0.4.2"
+criteria = "safe-to-deploy"
+
 [[exemptions.criterion]]
 version = "0.4.0"
 criteria = "safe-to-run"
@@ -44,8 +68,44 @@ criteria = "safe-to-deploy"
 suggest = false
 notes = "Used by Windows targets."
 
+[[exemptions.errno]]
+version = "0.3.15"
+criteria = "safe-to-deploy"
+
+[[exemptions.fastrand]]
+version = "2.5.0"
+criteria = "safe-to-deploy"
+
+[[exemptions.find-msvc-tools]]
+version = "0.1.16"
+criteria = "safe-to-run"
+
+[[exemptions.half]]
+version = "2.7.1"
+criteria = "safe-to-run"
+
+[[exemptions.hashbrown]]
+version = "0.17.2"
+criteria = "safe-to-deploy"
+
+[[exemptions.js-sys]]
+version = "0.3.107"
+criteria = "safe-to-deploy"
+
+[[exemptions.libc]]
+version = "0.2.191"
+criteria = "safe-to-deploy"
+
+[[exemptions.litrs]]
+version = "1.1.0"
+criteria = "safe-to-deploy"
+
+[[exemptions.log]]
+version = "0.4.35"
+criteria = "safe-to-deploy"
+
 [[exemptions.r-efi]]
-version = "5.3.0"
+version = "5.2.0"
 criteria = "safe-to-deploy"
 suggest = false
 notes = "Used by UEFI targets."
@@ -55,6 +115,30 @@ version = "0.5.18"
 criteria = "safe-to-deploy"
 suggest = false
 notes = "Used by Redox OS targets."
+
+[[exemptions.smallvec]]
+version = "1.16.6"
+criteria = "safe-to-deploy"
+
+[[exemptions.unicode-width]]
+version = "0.2.3"
+criteria = "safe-to-deploy"
+
+[[exemptions.wasm-bindgen]]
+version = "0.2.130"
+criteria = "safe-to-deploy"
+
+[[exemptions.wasm-bindgen-macro]]
+version = "0.2.130"
+criteria = "safe-to-deploy"
+
+[[exemptions.wasm-bindgen-macro-support]]
+version = "0.2.130"
+criteria = "safe-to-deploy"
+
+[[exemptions.wasm-bindgen-shared]]
+version = "0.2.130"
+criteria = "safe-to-deploy"
 
 [[exemptions.winapi]]
 version = "0.3.9"
@@ -73,3 +157,11 @@ version = "0.4.0"
 criteria = "safe-to-deploy"
 suggest = false
 notes = "Used by Windows targets."
+
+[[exemptions.zerocopy]]
+version = "0.8.66"
+criteria = "safe-to-deploy"
+
+[[exemptions.zerocopy-derive]]
+version = "0.8.66"
+criteria = "safe-to-deploy"
